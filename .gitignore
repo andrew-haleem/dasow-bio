@@ -33,3 +33,7 @@ __pycache__/
 # OS Files
 .DS_Store
 Thumbs.db
+
+# SweetClaude runtime state (per machine)
+.sweetclaude/state/
+.sweetclaude/cache/
